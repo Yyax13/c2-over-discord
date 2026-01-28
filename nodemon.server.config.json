@@ -1,0 +1,6 @@
+{
+  "watch": ["src/*"],
+  "ignore": ["*.log.json", "logs/*", "tmp/*", "**/*.test.js", ".log"],
+  "ext": "js,mjs,cjs,json,ts",
+  "exec": "tsx src/server.ts"
+}

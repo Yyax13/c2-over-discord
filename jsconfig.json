@@ -1,0 +1,21 @@
+{
+    "exclude": [
+        "node_modules",
+        "**/dist"
+
+    ],
+    "compilerOptions": {
+        "baseUrl": "./src",
+        "paths": {
+            "@/*": [
+                "*"
+
+            ]
+
+        }
+
+    },
+    "include": [
+        "src"
+    ]
+}
